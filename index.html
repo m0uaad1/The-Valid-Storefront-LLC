@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>The Valid Storefront LLC — Food Delivery Service</title>
-  <meta name="description" content="The Valid Storefront LLC — fast, friendly food delivery service. Westlake Village, CA. Orange & black aesthetic."/>
+  <title>Poured Perfection LLC — Poured Glasses Shop</title>
+  <meta name="description" content="Poured Perfection LLC — artisan poured glasses & drinkware. Waterford, CA. Orange & blue aesthetic."/>
   <style>
     :root{
       --orange:#ff7b00;       /* primary orange */
-      --orange-2:#ffa04d;     /* lighter orange */
+      --orange-2:#ffb15f;     /* lighter orange */
+      --blue:#1e3a8a;         /* deep blue */
+      --blue-2:#3b82f6;       /* bright blue */
       --ink:#f3f4f6;          /* light text */
       --muted:#c9c9c9;        /* muted text */
       --bg:#0a0a0a;           /* deep black */
@@ -18,8 +20,8 @@
     html,body{
       margin:0;padding:0;
       background:
-        radial-gradient(900px 600px at 110% -10%, rgba(255,123,0,.14), transparent 60%),
-        radial-gradient(700px 500px at -10% 10%, rgba(255,160,77,.16), transparent 55%),
+        radial-gradient(900px 600px at 110% -10%, rgba(30,58,138,.18), transparent 60%),
+        radial-gradient(700px 500px at -10% 10%, rgba(255,123,0,.16), transparent 55%),
         var(--bg);
       color:var(--ink);
       font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
@@ -46,13 +48,13 @@
     nav a:hover{color:#fff}
     nav a:hover:after{opacity:1; transform:scaleX(1)}
     .cta-btn{
-      background:linear-gradient(135deg,var(--orange),#ffb15f);
-      color:#1b1107; padding:10px 14px; border-radius:12px; font-weight:900;
+      background:linear-gradient(135deg,var(--orange),var(--blue-2));
+      color:#0a0a0a; padding:10px 14px; border-radius:12px; font-weight:900;
       box-shadow:0 8px 24px rgba(255,123,0,.35)
     }
 
     /* Hero */
-    .hero-wrap{padding:56px 24px; background:radial-gradient(600px 360px at 70% -20%, rgba(255,160,77,.18), transparent 60%)}
+    .hero-wrap{padding:56px 24px; background:radial-gradient(600px 360px at 70% -20%, rgba(59,130,246,.18), transparent 60%)}
     .hero-card{
       background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
       border:1px solid rgba(255,255,255,.08); border-radius:28px;
@@ -62,15 +64,15 @@
     }
     @keyframes cardIn{to{transform:translateY(0);opacity:1}}
     .hero-badge{
-      display:inline-flex; align-items:center; gap:10px; background:rgba(255,123,0,.18); color:#fff0e0;
-      padding:6px 12px; border-radius:999px; font-size:.9rem; font-weight:800; border:1px solid rgba(255,123,0,.35)
+      display:inline-flex; align-items:center; gap:10px; background:linear-gradient(90deg, rgba(255,123,0,.18), rgba(30,58,138,.18));
+      color:#fff0e0; padding:6px 12px; border-radius:999px; font-size:.9rem; font-weight:800; border:1px solid rgba(255,123,0,.35)
     }
     .hero-title{font-size:clamp(30px,5vw,56px); line-height:1.1; margin:14px 0 10px; font-weight:900; letter-spacing:-.02em}
-    .hero-title .grad{background:linear-gradient(90deg,#ffa04d,#ff7b00,#ffb15f); -webkit-background-clip:text; color:transparent}
+    .hero-title .grad{background:linear-gradient(90deg,#ffb15f,#ff7b00,#3b82f6,#1e3a8a); -webkit-background-clip:text; color:transparent}
     .hero-sub{font-size:1.06rem; color:var(--muted)}
     .hero-actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
     .btn{border:1px solid rgba(255,255,255,.12); color:#fff; background:linear-gradient(180deg,#0a0a0a,#141414); padding:12px 18px; border-radius:16px; font-weight:800; box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
-    .btn.secondary{background:linear-gradient(135deg,var(--orange),#ffb15f); border-color:transparent; color:#1b1107}
+    .btn.secondary{background:linear-gradient(135deg,var(--orange),var(--blue-2)); border-color:transparent; color:#0a0a0a}
     .btn:hover{transform:translateY(-1px); box-shadow:0 12px 26px rgba(0,0,0,.55)}
     .hero-media{
       border-radius:18px; overflow:hidden; aspect-ratio:4/3; background:linear-gradient(180deg,#0a0a0a,#141414);
@@ -80,7 +82,7 @@
 
     /* Sections */
     section{padding:64px 24px}
-    section h2{font-size:clamp(22px,3vw,34px); margin:0 0 14px; font-weight:900; color:#ffd0a1}
+    section h2{font-size:clamp(22px,3vw,34px); margin:0 0 14px; font-weight:900; color:#cfe0ff}
     .muted{color:var(--muted)}
 
     /* Cards */
@@ -92,7 +94,7 @@
     }
     .card.reveal{animation:reveal .7s ease-out forwards}
     @keyframes reveal{to{transform:translateY(0); opacity:1}}
-    .card h3{margin:0 0 6px; font-size:1.06rem; color:#ffe2c6}
+    .card h3{margin:0 0 6px; font-size:1.06rem; color:#ffddb5}
 
     /* Gallery */
     .gallery{display:grid; grid-template-columns:repeat(12,1fr); gap:12px}
@@ -104,7 +106,7 @@
 
     /* Contact */
     .contact-box{
-      background:linear-gradient(135deg, rgba(255,123,0,.18), rgba(255,160,77,.14));
+      background:linear-gradient(135deg, rgba(30,58,138,.18), rgba(255,123,0,.16));
       color:#ffe9d6; border-radius:20px; padding:22px; display:grid; gap:10px; border:1px solid rgba(255,255,255,.12)
     }
     .contact-actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:8px}
@@ -128,10 +130,10 @@
   <!-- Header -->
   <header>
     <div class="topbar container">
-      <div class="brand">The Valid Storefront LLC</div>
+      <div class="brand">Poured Perfection LLC</div>
       <nav>
         <a href="#about">About</a>
-        <a href="#services">Services</a>
+        <a href="#collection">Collection</a>
         <a href="#gallery">Gallery</a>
         <a href="#contact" class="cta-btn">Contact</a>
       </nav>
@@ -143,20 +145,20 @@
     <div class="container">
       <div class="hero-card">
         <div>
-          <span class="hero-badge">Food Delivery Service</span>
-          <h1 class="hero-title">Fresh meals, <span class="grad">fast to your door</span>.</h1>
-          <p class="hero-sub">The Valid Storefront LLC brings restaurants to you—quick, reliable delivery across Westlake Village and nearby areas.</p>
+          <span class="hero-badge">Poured Glasses Shop</span>
+          <h1 class="hero-title">Elegance poured with <span class="grad">color & craft</span>.</h1>
+          <p class="hero-sub">Artisan drinkware handcrafted with precision—unique silhouettes, rich hues, and everyday durability. Based in Waterford, California.</p>
           <div class="hero-actions">
-            <a class="btn" href="#services">See Services</a>
-            <a class="btn secondary" href="#contact">Order / Contact</a>
+            <a class="btn" href="#collection">Browse Collection</a>
+            <a class="btn secondary" href="#contact">Contact Us</a>
           </div>
-          <p class="muted" style="margin-top:10px; font-weight:600">+1 430 359 0856 • admin@vorlivia.shop</p>
+          <p class="muted" style="margin-top:10px; font-weight:600">+1 337 473 8890 • service@ralvoria.shop</p>
         </div>
         <div class="hero-media">
-          <img src="https://static.vecteezy.com/system/resources/previews/002/001/999/non_2x/food-delivery-service-vector.jpg" alt="Food delivery vector 1">
-          <img src="https://avatars.mds.yandex.net/i?id=1bc3066fc539510d5e51716676dd4a2d6dcb033b-4944710-images-thumbs&n=13" alt="Rider with delivery bag">
-          <img src="https://static.vecteezy.com/system/resources/previews/002/001/973/non_2x/food-delivery-service-design-vector.jpg" alt="Food delivery vector 2">
-          <img src="https://avatars.mds.yandex.net/i?id=eb03ddbc43118910d08dc66b1429edbad0c1cb46-4120498-images-thumbs&n=13" alt="Delivery scooter icon">
+          <img src="https://i.pinimg.com/originals/9b/ff/d0/9bffd0bdeb4aecd2cad968055d1d3a56.jpg" alt="Set of colorful poured glasses">
+          <img src="https://s.ecrater.com/stores/159990/515808083c7ee_159990b.jpg" alt="Handmade glassware on table">
+          <img src="https://avatars.mds.yandex.net/get-ydo/11397567/2a0000018d30960864b89da5efa33b73cf88/diploma" alt="Art glass award piece">
+          <img src="https://i.pinimg.com/originals/a2/af/9e/a2af9e8792c672d66a895dea2c1a2982.jpg" alt="Blue-orange gradient glass cup">
         </div>
       </div>
     </div>
@@ -166,24 +168,24 @@
   <section id="about" class="container">
     <h2>About Us</h2>
     <p class="muted">
-      We connect hungry customers with their favorite local restaurants. Easy ordering, transparent ETAs, and friendly drivers—so your food arrives hot and on time.
+      We celebrate molten art in motion. Each glass is poured, shaped, and annealed for strength—balancing vivid color with timeless form.
     </p>
     <div class="cards" style="margin-top:12px">
-      <article class="card reveal"><h3>Wide Coverage</h3><p>Serving Westlake Village (91361) and nearby neighborhoods.</p></article>
-      <article class="card reveal"><h3>Real-Time Tracking</h3><p>Follow your order from pick-up to doorstep.</p></article>
-      <article class="card reveal"><h3>Safe Handling</h3><p>Sealed packaging and careful transport.</p></article>
-      <article class="card reveal"><h3>Support</h3><p>Quick help for order changes or special instructions.</p></article>
+      <article class="card reveal"><h3>Crafted Quality</h3><p>Controlled temperatures and careful annealing for longevity.</p></article>
+      <article class="card reveal"><h3>Signature Colors</h3><p>Vibrant oranges & deep blues inspired by kiln flame and ocean tones.</p></article>
+      <article class="card reveal"><h3>Small Batches</h3><p>Limited runs keep every set unique.</p></article>
+      <article class="card reveal"><h3>Sustainable</h3><p>Packed with recycled materials and minimal plastic.</p></article>
     </div>
   </section>
 
-  <!-- Services -->
-  <section id="services" class="container">
-    <h2>Our Services</h2>
+  <!-- Collection -->
+  <section id="collection" class="container">
+    <h2>Our Collection</h2>
     <div class="cards">
-      <article class="card reveal"><h3>Restaurant Delivery</h3><p>Lunch, dinner, and late-night cravings delivered fast.</p><span class="muted">ETA updates</span></article>
-      <article class="card reveal"><h3>Group Orders</h3><p>Coordinate office meals and family feasts easily.</p><span class="muted">Shared links</span></article>
-      <article class="card reveal"><h3>Scheduled Delivery</h3><p>Pick a time window that fits your day.</p><span class="muted">Plan ahead</span></article>
-      <article class="card reveal"><h3>Contactless Drop-off</h3><p>Safe, simple hand-off at your door.</p><span class="muted">Your preference</span></article>
+      <article class="card reveal"><h3>Tumblers</h3><p>Daily-use glasses with smooth rims and balanced weight.</p><span class="muted">Set of 4 / 8</span></article>
+      <article class="card reveal"><h3>Stemless Wine</h3><p>Low-profile elegance with a comfortable grip.</p><span class="muted">Hand-polished</span></article>
+      <article class="card reveal"><h3>Carafes</h3><p>Sleek pour for water, juice, or table wine.</p><span class="muted">Heat-tempered</span></article>
+      <article class="card reveal"><h3>Gift Sets</h3><p>Curated colorways packaged for easy gifting.</p><span class="muted">Limited</span></article>
     </div>
   </section>
 
@@ -191,10 +193,10 @@
   <section id="gallery" class="container">
     <h2>Gallery</h2>
     <div class="gallery">
-      <img src="https://static.vecteezy.com/system/resources/previews/002/001/999/non_2x/food-delivery-service-vector.jpg" alt="Delivery vector">
-      <img src="https://static.vecteezy.com/system/resources/previews/002/001/973/non_2x/food-delivery-service-design-vector.jpg" alt="Service design">
-      <img src="https://avatars.mds.yandex.net/i?id=1bc3066fc539510d5e51716676dd4a2d6dcb033b-4944710-images-thumbs&n=13" alt="Courier">
-      <img src="https://avatars.mds.yandex.net/i?id=eb03ddbc43118910d08dc66b1429edbad0c1cb46-4120498-images-thumbs&n=13" alt="Scooter icon">
+      <img src="https://i.pinimg.com/originals/9b/ff/d0/9bffd0bdeb4aecd2cad968055d1d3a56.jpg" alt="Colorful glass set">
+      <img src="https://s.ecrater.com/stores/159990/515808083c7ee_159990b.jpg" alt="Handmade glass pieces">
+      <img src="https://avatars.mds.yandex.net/get-ydo/11397567/2a0000018d30960864b89da5efa33b73cf88/diploma" alt="Art glass award">
+      <img src="https://i.pinimg.com/originals/a2/af/9e/a2af9e8792c672d66a895dea2c1a2982.jpg" alt="Blue orange glass">
     </div>
   </section>
 
@@ -202,21 +204,21 @@
   <section id="contact" class="container">
     <h2>Contact</h2>
     <div class="contact-box">
-      <div><strong>Company:</strong> The Valid Storefront LLC</div>
-      <div><strong>Domain:</strong> Food Delivery Service</div>
-      <div><strong>Phone:</strong> +1 430 359 0856</div>
-      <div><strong>Email:</strong> admin@vorlivia.shop</div>
-      <div><strong>Address:</strong> CHESHIRE HILLS CT, WESTLAKE VILLAGE, CA 91361, United States</div>
+      <div><strong>Company:</strong> Poured Perfection LLC</div>
+      <div><strong>Domain:</strong> Poured Glasses Shop</div>
+      <div><strong>Phone:</strong> +1 337 473 8890</div>
+      <div><strong>Email:</strong> service@ralvoria.shop</div>
+      <div><strong>Address:</strong> PAMONA ST, WATERFORD, CA 95386, United States</div>
       <div class="contact-actions">
-        <a href="mailto:admin@vorlivia.shop?subject=Order%20Inquiry%20-%20The%20Valid%20Storefront" target="_blank" rel="noopener">Email Us</a>
-        <a href="tel:+14303590856">Call Now</a>
-        <a href="https://wa.me/14303590856" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:service@ralvoria.shop?subject=Inquiry%20-%20Poured%20Perfection" target="_blank" rel="noopener">Email Us</a>
+        <a href="tel:+13374738890">Call Now</a>
+        <a href="https://wa.me/13374738890" target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>
   </section>
 
   <footer>
-    © 2025 The Valid Storefront LLC — All rights reserved
+    © 2025 Poured Perfection LLC — All rights reserved
   </footer>
 
   <script>
